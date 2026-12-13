@@ -1,0 +1,26 @@
+[project]
+name = "sua-bot"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "PulsarST", email = "tamerlan.zh25@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "aiogram>=3.34.0",
+    "dotenv>=0.9.9",
+    "openai>=3.66.0",
+    "pypdf>=6.0",
+    "qdrant-client>=1.20.0",
+    "websockets>=15",
+]
+
+[project.scripts]
+sua-bot = "sua_bot:main"
+sua-bot-ingest = "sua_bot.rag.ingest:main"
+sua-bot-sudosym = "sua_bot.sudosym:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
